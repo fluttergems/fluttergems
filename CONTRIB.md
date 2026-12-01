@@ -282,3 +282,10 @@ Please add your package at the end of the table:
 | llm_markdown_parser | https://pub.dev/packages/llm_markdown_parser | https://fluttergems.dev/markdown/ |
 | llm_markdown_chat | https://pub.dev/packages/llm_markdown_chat | https://fluttergems.dev/chatgpt-llm-genai/ |
 | llm_markdown_firebase_ai | https://pub.dev/packages/llm_markdown_firebase_ai | https://fluttergems.dev/chatgpt-llm-genai/ |
+| llm_client | https://pub.dev/packages/llm_client | https://fluttergems.dev/chatgpt-llm-genai/ |
+| llm_markdown_client | https://pub.dev/packages/llm_markdown_client | https://fluttergems.dev/chatgpt-llm-genai/ |
+| llm_client_ai_toolkit | https://pub.dev/packages/llm_client_ai_toolkit | https://fluttergems.dev/chatgpt-llm-genai/ |
+| llm_structured_ui | https://pub.dev/packages/llm_structured_ui | https://fluttergems.dev/chatgpt-llm-genai/ |
+| server_sent_events | https://pub.dev/packages/server_sent_events | https://fluttergems.dev/server-sent-events/ |
+| server_sent_events_flutter | https://pub.dev/packages/server_sent_events_flutter | https://fluttergems.dev/server-sent-events/ |
+| partial_json | https://pub.dev/packages/partial_json | https://fluttergems.dev/json/ |
