@@ -279,3 +279,4 @@ Please add your package at the end of the table:
 | reel_text | https://pub.dev/packages/reel_text | https://fluttergems.dev/text-decoration-effect-animation/ |
 | phorm | https://pub.dev/packages/phorm | https://fluttergems.dev/sql-database/ |
 | tidy_imports | https://pub.dev/packages/tidy_imports | https://fluttergems.dev/developer-tools/ |
+| supabase_realtime_push | https://pub.dev/packages/supabase_realtime_push | https://fluttergems.dev/messaging-push-notification/ |
