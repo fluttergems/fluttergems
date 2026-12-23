@@ -278,3 +278,12 @@ Please add your package at the end of the table:
 | hijri_plus | https://pub.dev/packages/hijri_plus | https://fluttergems.dev/date-time-utilities/ |
 | reel_text | https://pub.dev/packages/reel_text | https://fluttergems.dev/text-decoration-effect-animation/ |
 | phorm | https://pub.dev/packages/phorm | https://fluttergems.dev/sql-database/ |
+| lucia | https://pub.dev/packages/lucia | https://fluttergems.dev/state-management/ |
+| flutter_lucia | https://pub.dev/packages/flutter_lucia | https://fluttergems.dev/state-management/ |
+| lucia_prime | https://pub.dev/packages/lucia_prime | https://fluttergems.dev/state-management/ |
+| lucia_router | https://pub.dev/packages/lucia_router | https://fluttergems.dev/routing/ |
+| lucia_net | https://pub.dev/packages/lucia_net | https://fluttergems.dev/http-client-utilities/ |
+| lucia_grpc | https://pub.dev/packages/lucia_grpc | |
+| lucia_paths | https://pub.dev/packages/lucia_paths | https://fluttergems.dev/file-folder-path-util/ |
+| lucia_test | https://pub.dev/packages/lucia_test | https://fluttergems.dev/testing/ |
+| lucia_lint | https://pub.dev/packages/lucia_lint | https://fluttergems.dev/linter/ |
