@@ -278,3 +278,17 @@ Please add your package at the end of the table:
 | hijri_plus | https://pub.dev/packages/hijri_plus | https://fluttergems.dev/date-time-utilities/ |
 | reel_text | https://pub.dev/packages/reel_text | https://fluttergems.dev/text-decoration-effect-animation/ |
 | phorm | https://pub.dev/packages/phorm | https://fluttergems.dev/sql-database/ |
+| flutter_rich_notifications | https://pub.dev/packages/flutter_rich_notifications | https://fluttergems.dev/messaging-push-notification/ |
+| interactive_keyboard_dismiss | https://pub.dev/packages/interactive_keyboard_dismiss | https://fluttergems.dev/keyboard/ |
+| flutter_control_center | https://pub.dev/packages/flutter_control_center | https://fluttergems.dev/android-ios/ |
+| wear_os_tiles | https://pub.dev/packages/wear_os_tiles | https://fluttergems.dev/tv-watch-car/ |
+| input_language | https://pub.dev/packages/input_language | https://fluttergems.dev/keyboard/ |
+| mobius_carousel | https://pub.dev/packages/mobius_carousel | https://fluttergems.dev/carousel-cover-flow/ |
+| scroll_transition | https://pub.dev/packages/scroll_transition | https://fluttergems.dev/scrollable-scrollview-scrollbar/ |
+| material_defaults | https://pub.dev/packages/material_defaults | https://fluttergems.dev/design-system/ |
+| middle_click_autoscroll | https://pub.dev/packages/middle_click_autoscroll | https://fluttergems.dev/scrollable-scrollview-scrollbar/ |
+| universal_spell_check | https://pub.dev/packages/universal_spell_check | https://fluttergems.dev/form/ |
+| web_update_guard | https://pub.dev/packages/web_update_guard | https://fluttergems.dev/web/ |
+| native_proxy_resolver | https://pub.dev/packages/native_proxy_resolver | https://fluttergems.dev/http-client-utilities/ |
+| aether_thread | https://pub.dev/packages/aether_thread |  |
+| morphos_ui | https://pub.dev/packages/morphos_ui | https://fluttergems.dev/animation-transition/ |
