@@ -278,3 +278,4 @@ Please add your package at the end of the table:
 | hijri_plus | https://pub.dev/packages/hijri_plus | https://fluttergems.dev/date-time-utilities/ |
 | reel_text | https://pub.dev/packages/reel_text | https://fluttergems.dev/text-decoration-effect-animation/ |
 | phorm | https://pub.dev/packages/phorm | https://fluttergems.dev/sql-database/ |
+| page_motion | https://pub.dev/packages/page_motion | https://fluttergems.dev/page-motion/ |
